@@ -10,6 +10,7 @@
   <p>
     <a href="https://haodazhu.com/projects/dalio/"><img src="./assets/badge-project.svg" alt="Project page" height="28"></a>
     <a href="./paper/DALIO.pdf"><img src="./assets/badge-paper.svg" alt="Accepted manuscript PDF" height="28"></a>
+    <a href="https://arxiv.org/abs/2611.40511"><img src="./assets/badge-arxiv.svg" alt="arXiv: 2611.40511" height="28"></a>
     <a href="https://doi.org/10.1109/TMECH.2026.3743676"><img src="./assets/badge-ieee.svg" alt="IEEE Xplore publication" height="28"></a>
   </p>
 </div>

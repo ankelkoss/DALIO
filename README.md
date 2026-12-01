@@ -54,3 +54,21 @@ In a separate high-speed trial, the aircraft completed two loops between five wa
 ![Forest flight point cloud, velocity-coloured trajectory, planning displays and recorded flight views](./assets/forest-flight.webp)
 
 [Watch the forest flight clip (MP4)](./assets/forest-flight.mp4)
+
+## Citation
+
+If you use DALIO in your research, please cite:
+
+```bibtex
+@article{zhu2026dalio,
+  author  = {Zhu, Haoda and Zhu, Fangcheng and Fang, Yuhao and Han, Jiale
+             and Ren, Yunfan and Liang, Siqi and Yin, Longji and Mei, Jie
+             and Zhang, Fu},
+  title   = {{DALIO}: Degeneracy-Aware, Efficient {LiDAR}-Inertial Odometry
+             With Adaptive Multiresolution Mapping},
+  journal = {IEEE/ASME Transactions on Mechatronics},
+  year    = {2026},
+  pages   = {1--12},
+  doi     = {10.1109/TMECH.2026.3743676}
+}
+```

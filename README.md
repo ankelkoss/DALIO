@@ -12,6 +12,8 @@
     <a href="./paper/DALIO.pdf"><img src="./assets/badge-paper.svg" alt="Accepted manuscript PDF" height="28"></a>
     <a href="https://arxiv.org/abs/2611.40511"><img src="./assets/badge-arxiv.svg" alt="arXiv: 2611.40511" height="28"></a>
     <a href="https://doi.org/10.1109/TMECH.2026.3743676"><img src="./assets/badge-ieee.svg" alt="IEEE Xplore publication" height="28"></a>
+    <a href="https://www.youtube.com/watch?v=pYbZVOGdy2s"><img src="./assets/badge-youtube.svg" alt="YouTube: DALIO project film" height="28"></a>
+    <a href="https://b23.tv/8bFkk7p"><img src="./assets/badge-bilibili.svg" alt="Bilibili: DALIO project film" height="28"></a>
   </p>
 </div>
 

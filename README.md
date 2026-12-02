@@ -56,6 +56,10 @@ In a separate high-speed trial, the aircraft completed two loops between five wa
 
 [Watch the forest flight clip (MP4)](./assets/forest-flight.mp4)
 
+## Contributions
+
+Many thanks to our labmates Zhengzhe Xu and Kaiwen Jiang for their outstanding contributions to the Forest Flight experiments. This impressive demo wouldn't have been possible without their support. You can watch demos of other flight strategies here: https://b23.tv/ZIs5sRk
+
 ## Citation
 
 If you use DALIO in your research, please cite:

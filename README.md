@@ -19,6 +19,7 @@
 
 ## Updates
 
+- **Dec. 3, 2026** — Code access requests: a first batch of requests has already been reviewed and answered. GitHub limits how many repository invitations we can send over a given period, so the remaining requests will be approved over the next few days rather than all at once. If your request has not been approved after a long wait, please contact us at [haodazhumars@connect.hku.hk](mailto:haodazhumars@connect.hku.hk).
 - **Dec. 1, 2026** — Added the [accepted manuscript](./paper/DALIO.pdf), field-experiment figures, and demo clips to this showcase.
 - **Nov. 2, 2026** — The paper's DOI was registered. Read the version of record on [IEEE Xplore](https://doi.org/10.1109/TMECH.2026.3743676).
 
